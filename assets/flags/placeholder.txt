@@ -1,0 +1,8 @@
+Place country flag PNG images here.
+For example:
+- JP.png
+- CN.png
+- KR.png
+- ID.png
+- MY.png
+etc.
